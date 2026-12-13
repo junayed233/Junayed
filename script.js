@@ -1,4 +1,4 @@
-const CONFIG={name:"Junayed Hossain",role:"Web3 Community Manager",code:"ID · 2026 · JH-01",photo:"assets/me-card.webp",strapText:"WEB3 COMMUNITY MANAGER • JUNAYED HOSSAIN • "};
+const CONFIG={name:"Junayed Hossain",role:"Web3 Community Manager",code:"ID · 2026 · JH-01",photo:"me-card.webp",strapText:"WEB3 COMMUNITY MANAGER • JUNAYED HOSSAIN • "};
 /* ID card */
 /* ===== Physics: a rope made of points (Verlet integration) =====
      The strap is 12 points joined by "sticks". Every frame each point keeps its speed, gravity pulls it down,
@@ -201,7 +201,7 @@ const CONFIG={name:"Junayed Hossain",role:"Web3 Community Manager",code:"ID · 2
 
   // load the heavy 3D last, only on computers, once the page is idle
   if (finePointer && !reduceMotion) {
-    const go = () => { frame.src = `collab/venom.html?label=${encodeURIComponent(CONFIG.label)}`; };
+    const go = () => { frame.src = `venom.html?label=${encodeURIComponent(CONFIG.label)}`; };
     setTimeout(() => ("requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 3000 }) : go()), 800);
   } else {
     frame.remove();
